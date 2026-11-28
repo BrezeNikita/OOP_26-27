@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Laba10/Laba10.csproj" />
+  <Project Path="OrganizationLibrary/OrganizationLibrary.csproj" />
+  <Project Path="TestProject1/TestProject1.csproj" Id="6f95891a-1cbe-4726-ab14-2e7c9014f85d" />
+</Solution>
